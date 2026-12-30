@@ -1,0 +1,948 @@
+{
+  "brand": {
+    "nameAr": "تشيكن كيكرز",
+    "nameEn": "CHICKEN KICKERS",
+    "hotline": "15497",
+    "currency": "EGP",
+    "currencyAr": "ج.م"
+  },
+  "pricing": {
+    "vatIncluded": true,
+    "note": "جميع الأسعار شاملة ضريبة القيمة المضافة"
+  },
+  "featured": [
+    "classic-kickers",
+    "kickers-mix",
+    "8-broast",
+    "kickers-wrap"
+  ],
+  "heroCombo": "16-mix",
+  "optionGroups": {
+    "spice": {
+      "id": "spice",
+      "labelAr": "درجة الحرارة",
+      "required": true,
+      "multi": false,
+      "options": [
+        {
+          "id": "regular",
+          "labelAr": "عادي",
+          "delta": 0
+        },
+        {
+          "id": "spicy",
+          "labelAr": "سبايسي",
+          "delta": 0
+        }
+      ]
+    },
+    "combo": {
+      "id": "combo",
+      "labelAr": "كومبو",
+      "required": true,
+      "multi": false,
+      "options": [
+        {
+          "id": "none",
+          "labelAr": "من غير كومبو",
+          "delta": 0
+        },
+        {
+          "id": "combo",
+          "labelAr": "كومبو",
+          "delta": 50
+        },
+        {
+          "id": "combo-cheese",
+          "labelAr": "كومبو تشيز",
+          "delta": 65
+        },
+        {
+          "id": "friskies",
+          "labelAr": "فريسكيز",
+          "delta": 65
+        }
+      ]
+    },
+    "extras": {
+      "id": "extras",
+      "labelAr": "إضافات",
+      "required": false,
+      "multi": true,
+      "options": [
+        {
+          "id": "bread",
+          "labelAr": "عيش",
+          "delta": 5
+        },
+        {
+          "id": "pickles",
+          "labelAr": "مخلل",
+          "delta": 10
+        },
+        {
+          "id": "mushroom",
+          "labelAr": "مشروم",
+          "delta": 20
+        },
+        {
+          "id": "cheese",
+          "labelAr": "شريحة جبنة",
+          "delta": 10
+        },
+        {
+          "id": "jalapeno",
+          "labelAr": "هالبينو",
+          "delta": 10
+        },
+        {
+          "id": "smoked-beef",
+          "labelAr": "سموكد بيف",
+          "delta": 20
+        },
+        {
+          "id": "beef-bacon",
+          "labelAr": "بيف بيكون",
+          "delta": 20
+        },
+        {
+          "id": "smoked-turkey",
+          "labelAr": "سموكد تركي",
+          "delta": 20
+        },
+        {
+          "id": "extra-fillet",
+          "labelAr": "فيلية زيادة",
+          "delta": 60
+        },
+        {
+          "id": "extra-breast",
+          "labelAr": "صدر زيادة",
+          "delta": 65
+        },
+        {
+          "id": "extra-strips",
+          "labelAr": "ستربس زيادة",
+          "delta": 55
+        }
+      ]
+    },
+    "sauce": {
+      "id": "sauce",
+      "labelAr": "الصوص",
+      "required": false,
+      "multi": true,
+      "options": [
+        {
+          "id": "ranch",
+          "labelAr": "رانش",
+          "delta": 15
+        },
+        {
+          "id": "bbq",
+          "labelAr": "باربكيو",
+          "delta": 15
+        },
+        {
+          "id": "cheese",
+          "labelAr": "تشيز",
+          "delta": 15
+        },
+        {
+          "id": "hot",
+          "labelAr": "سبايسي",
+          "delta": 15
+        },
+        {
+          "id": "honey",
+          "labelAr": "هاني مستارد",
+          "delta": 15
+        },
+        {
+          "id": "garlic",
+          "labelAr": "توم",
+          "delta": 15
+        },
+        {
+          "id": "caesar",
+          "labelAr": "سيزر",
+          "delta": 15
+        },
+        {
+          "id": "kickers",
+          "labelAr": "كيكرز",
+          "delta": 15
+        },
+        {
+          "id": "smoky",
+          "labelAr": "سموكي",
+          "delta": 15
+        },
+        {
+          "id": "chili",
+          "labelAr": "تشيلي",
+          "delta": 15
+        }
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "appetizers",
+      "nameAr": "المقبلات",
+      "nameEn": "Appetizers",
+      "items": [
+        {
+          "id": "fire-fries",
+          "nameAr": "فاير فرايز",
+          "nameEn": "FIRE-FRIES",
+          "price": 90
+        },
+        {
+          "id": "ranch-fries",
+          "nameAr": "رانش فرايز",
+          "nameEn": "RANCH-FRIES",
+          "price": 80
+        },
+        {
+          "id": "cold-fries",
+          "nameAr": "كولد فرايز",
+          "nameEn": "COLD-FRIES",
+          "price": 80
+        },
+        {
+          "id": "waffle-kickers",
+          "nameAr": "كيكرز وافل",
+          "nameEn": "WAFFLE-KICKERS",
+          "price": 80
+        },
+        {
+          "id": "kickers-plate",
+          "nameAr": "كيكرز بليت",
+          "nameEn": "KICKERS-PLATE",
+          "price": 185
+        },
+        {
+          "id": "rizo",
+          "nameAr": "ريزو",
+          "nameEn": "RIZO",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "id": "meals",
+      "nameAr": "وجبات فردية",
+      "nameEn": "Individual Meals",
+      "items": [
+        {
+          "id": "kickers-dinner",
+          "nameAr": "كيكرز دينر",
+          "nameEn": "KICKERS-DINNER",
+          "price": 190,
+          "spiceOption": true
+        },
+        {
+          "id": "kickers-strips",
+          "nameAr": "كيكرز ستربس",
+          "nameEn": "KICKERS-STRIPS",
+          "price": 190,
+          "spiceOption": true
+        },
+        {
+          "id": "kickers-mix",
+          "nameAr": "كيكرز ميكس",
+          "nameEn": "KICKERS-MIX",
+          "price": 200,
+          "spiceOption": true
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "nameAr": "ساندوتشات",
+      "nameEn": "Sandwiches",
+      "items": [
+        {
+          "id": "classic-kickers",
+          "nameAr": "كلاسيك كيكرز",
+          "nameEn": "CLASSIC-KICKERS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 125
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 155
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 190
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "honey-mustard",
+          "nameAr": "هاني مستارد",
+          "nameEn": "HONEY-MUSTARD",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 135
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 165
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 200
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "sweet-chili",
+          "nameAr": "سويت تشيلي",
+          "nameEn": "SWEET-CHILI",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 135
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 165
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 200
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "mexican-doritos",
+          "nameAr": "ميكسيكان دوريتوس",
+          "nameEn": "MEXICAN-DORITOS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 135
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 165
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 200
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "blue-cheese",
+          "nameAr": "بلو تشيز",
+          "nameEn": "BLUE-CHEESE",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 140
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 170
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 205
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "bbq-lozers",
+          "nameAr": "بي بي كيو لوزرز",
+          "nameEn": "BBQ-LOZERS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 140
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 170
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 205
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "caesar-kickers",
+          "nameAr": "سيزر كيكرز",
+          "nameEn": "CAESAR-KICKERS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 140
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 170
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 205
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "smoky-kickers",
+          "nameAr": "سموكي كيكرز",
+          "nameEn": "SMOKY-KICKERS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 140
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 170
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 205
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "cheesy-lozers",
+          "nameAr": "تشيزي لوزرز",
+          "nameEn": "CHEESY-LOZERS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 150
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 180
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 215
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "kickers-madness",
+          "nameAr": "كيكرز مادنس",
+          "nameEn": "KICKERS-MADNESS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 150
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 180
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 215
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "san-diego",
+          "nameAr": "سان دييجو",
+          "nameEn": "SAN-DIEGO",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 135
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 165
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 200
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "ranchi-mushroom",
+          "nameAr": "رانشي مشروم",
+          "nameEn": "RANCHI-MUSHROOM",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 145
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 175
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 210
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        },
+        {
+          "id": "hot-jets",
+          "nameAr": "هوت جيتس",
+          "nameEn": "HOT-JETS",
+          "sizes": [
+            {
+              "code": "S",
+              "labelAr": "سنجل",
+              "price": 145
+            },
+            {
+              "code": "D",
+              "labelAr": "دوبل",
+              "price": 175
+            },
+            {
+              "code": "T",
+              "labelAr": "تريبل",
+              "price": 210
+            }
+          ],
+          "spiceOption": true,
+          "extraGroups": [
+            "extras",
+            "combo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrap",
+      "nameAr": "راب",
+      "nameEn": "Wrap",
+      "items": [
+        {
+          "id": "kickers-wrap",
+          "nameAr": "كيكرز راب",
+          "nameEn": "KICKERS-WRAP",
+          "price": 100,
+          "spiceOption": true,
+          "extraGroups": [
+            "extras"
+          ]
+        },
+        {
+          "id": "junior-supreme",
+          "nameAr": "جونيور سوبريم",
+          "nameEn": "JUNIOR-SUPREME",
+          "price": 140,
+          "spiceOption": true,
+          "extraGroups": [
+            "extras"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combos",
+      "nameAr": "كومبو",
+      "nameEn": "Combos",
+      "items": [
+        {
+          "id": "doppio-meal",
+          "nameAr": "دوبيو ميل",
+          "nameEn": "DOPPIO-MEAL",
+          "price": 170
+        }
+      ]
+    },
+    {
+      "id": "family-box",
+      "nameAr": "بوكس العيلة",
+      "nameEn": "Family Box",
+      "items": [
+        {
+          "id": "8-broast",
+          "nameAr": "8 بروست",
+          "nameEn": "8-BROAST",
+          "price": 520
+        },
+        {
+          "id": "12-broast",
+          "nameAr": "12 بروست",
+          "nameEn": "12-BROAST",
+          "price": 680
+        },
+        {
+          "id": "16-broast",
+          "nameAr": "16 بروست",
+          "nameEn": "16-BROAST",
+          "price": 850
+        },
+        {
+          "id": "21-broast",
+          "nameAr": "21 بروست",
+          "nameEn": "21-BROAST",
+          "price": 1050
+        },
+        {
+          "id": "12-strips",
+          "nameAr": "12 ستربس",
+          "nameEn": "12-STRIPS",
+          "price": 630
+        },
+        {
+          "id": "16-mix",
+          "nameAr": "16 ميكس",
+          "nameEn": "16-MIX",
+          "price": 820
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "nameAr": "وجبات أطفال",
+      "nameEn": "Kids Meals",
+      "items": [
+        {
+          "id": "kids-meal",
+          "nameAr": "وجبة أطفال",
+          "nameEn": "KIDS-MEAL",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "ice-cream",
+      "nameAr": "آيس كريم",
+      "nameEn": "Ice Cream",
+      "items": [
+        {
+          "id": "sunday-caramel",
+          "nameAr": "صنداي كراميل",
+          "nameEn": "SUNDAY-CARAMEL",
+          "price": 50
+        },
+        {
+          "id": "sunday-chocolate",
+          "nameAr": "صنداي شوكولاتة",
+          "nameEn": "SUNDAY-CHOCOLATE",
+          "price": 50
+        },
+        {
+          "id": "biscuit",
+          "nameAr": "بسكوت",
+          "nameEn": "BISCUIT",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameAr": "أصناف جانبية",
+      "nameEn": "Sides",
+      "items": [
+        {
+          "id": "fries",
+          "nameAr": "فرنش فرايز",
+          "nameEn": "FRIES",
+          "price": 35
+        },
+        {
+          "id": "friskies-fries",
+          "nameAr": "فريسكيز فرايز",
+          "nameEn": "FRISKIES-FRIES",
+          "price": 45
+        },
+        {
+          "id": "waffle",
+          "nameAr": "وافل",
+          "nameEn": "WAFFLE",
+          "price": 45
+        },
+        {
+          "id": "family-fries",
+          "nameAr": "فاميلي فرايز",
+          "nameEn": "FAMILY-FRIES",
+          "price": 65
+        },
+        {
+          "id": "family-friskies",
+          "nameAr": "فاميلي فريسكيز",
+          "nameEn": "FAMILY-FRISKIES",
+          "price": 80
+        },
+        {
+          "id": "coleslaw",
+          "nameAr": "كول سلو",
+          "nameEn": "COLESLAW",
+          "sizes": [
+            {
+              "code": "M",
+              "labelAr": "ميديم",
+              "price": 30
+            },
+            {
+              "code": "L",
+              "labelAr": "لارج",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "id": "rice",
+          "nameAr": "رايس",
+          "nameEn": "RICE",
+          "price": 30
+        },
+        {
+          "id": "onion-rings",
+          "nameAr": "حلقات بصل",
+          "nameEn": "ONION-RINGS",
+          "price": 45
+        },
+        {
+          "id": "mozzarella-sticks",
+          "nameAr": "موتزاريلا ستيكس",
+          "nameEn": "MOZZARELLA-STICKS",
+          "price": 50
+        },
+        {
+          "id": "cheddar-jalapeno",
+          "nameAr": "شيدر هالبينو ستيكس",
+          "nameEn": "CHEDDAR-JALAPENO",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameAr": "مشروبات",
+      "nameEn": "Drinks",
+      "items": [
+        {
+          "id": "water",
+          "nameAr": "مياه",
+          "nameEn": "WATER",
+          "price": 10
+        },
+        {
+          "id": "juice",
+          "nameAr": "عصير",
+          "nameEn": "JUICE",
+          "price": 12
+        },
+        {
+          "id": "cola-can",
+          "nameAr": "كولا كان",
+          "nameEn": "COLA-CAN",
+          "price": 25
+        },
+        {
+          "id": "cola-1l",
+          "nameAr": "كولا 1 لتر",
+          "nameEn": "COLA-1L",
+          "price": 25
+        },
+        {
+          "id": "cola-2l",
+          "nameAr": "كولا 2 لتر",
+          "nameEn": "COLA-2L",
+          "price": 35
+        },
+        {
+          "id": "cola-machine",
+          "nameAr": "كولا ماشين",
+          "nameEn": "COLA MACHINE",
+          "sizes": [
+            {
+              "code": "M",
+              "labelAr": "ميديم",
+              "price": 18
+            },
+            {
+              "code": "L",
+              "labelAr": "لارج",
+              "price": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameAr": "إضافات",
+      "nameEn": "Extras",
+      "items": [
+        {
+          "id": "bread",
+          "nameAr": "عيش",
+          "nameEn": "BREAD",
+          "price": 5
+        },
+        {
+          "id": "pickles",
+          "nameAr": "مخلل",
+          "nameEn": "PICKLES",
+          "price": 10
+        },
+        {
+          "id": "mushroom",
+          "nameAr": "مشروم",
+          "nameEn": "MUSHROOM",
+          "price": 20
+        },
+        {
+          "id": "cheese-slice",
+          "nameAr": "شريحة جبنة",
+          "nameEn": "CHEESE-SLICE",
+          "price": 10
+        },
+        {
+          "id": "jalapeno",
+          "nameAr": "هالبينو",
+          "nameEn": "JALAPENO",
+          "price": 10
+        },
+        {
+          "id": "smoked-beef",
+          "nameAr": "سموكد بيف",
+          "nameEn": "SMOKED-BEEF",
+          "price": 20
+        },
+        {
+          "id": "beef-bacon",
+          "nameAr": "بيف بيكون",
+          "nameEn": "BEEF-BACON",
+          "price": 20
+        },
+        {
+          "id": "smoked-turkey",
+          "nameAr": "سموكد تركي",
+          "nameEn": "SMOKED-TURKEY",
+          "price": 20
+        },
+        {
+          "id": "extra-fillet",
+          "nameAr": "فيلية زيادة",
+          "nameEn": "EXTRA-FILLET",
+          "price": 60
+        },
+        {
+          "id": "extra-breast",
+          "nameAr": "صدر زيادة",
+          "nameEn": "EXTRA-BREAST",
+          "price": 65
+        },
+        {
+          "id": "extra-strips",
+          "nameAr": "ستربس زيادة",
+          "nameEn": "EXTRA-STRIPS",
+          "price": 55
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "unclear": []
+}
